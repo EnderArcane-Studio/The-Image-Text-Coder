@@ -4,38 +4,37 @@
 
 Current version: **0.2.0**
 
-Upload the SKILL.md file so that the outputs can be understood by artificial intelligence.
+Upload the `SKILL.md` file so that the outputs can be understood by artificial intelligence.
 
 **Note: Outputs were tested with ChatGPT, Grok, Gemini, Claude, Copilot, and Meta AI. Test success rates of the models are listed below.**
 
-   * Gemini
-    - Commentary test = Simple test successful, difficult test close.
-    - Recreating the image = simple success, difficult failure
+- **Gemini**
+  - Commentary test = Simple test successful, difficult test close.
+  - Recreating the image = Simple success, difficult failure.
 
-   * ChatGPT
-    - Interpretation = very close
-    - Recreating it successfully at difficulty level 2.
+- **ChatGPT**
+  - Interpretation = Very close.
+  - Recreating it successfully at difficulty level 2.
 
-    * Claude
-        - Interpretation = very close
-        - Re-rendering = successful at both levels (used SVG and Python tools because there was no visual rendering model)
+- **Claude**
+  - Interpretation = Very close.
+  - Re-rendering = Successful at both levels (used SVG and Python tools because there was no visual rendering model).
 
-    * Grok
-      - interpretation = close
-      - Recreate = Successful in both cases.
+- **Grok**
+  - Interpretation = Close.
+  - Recreate = Successful in both cases.
 
-    * Copilot
-    - Interpretation = close
-    Recreate = Successful in 2 cases
-    Note: Since Copilot does not have any skill support, the md text is provided as a prompt.
+- **Copilot**
+  - Interpretation = Close.
+  - Recreate = Successful in 2 cases.
+  - Note: Since Copilot does not have any skill support, the MD text is provided as a prompt.
 
-    * Meta AI
-     - Interpretation = complete success
-     - Recreate = start in both cases
-     Note: Since Meta AI does not have any skill support, the md text is provided as a prompt.
+- **Meta AI**
+  - Interpretation = Complete success.
+  - Recreate = Successful in both cases.
+  - Note: Since Meta AI does not have any skill support, the MD text is provided as a prompt.
 
-     **Although DeepSeek was subjected to testing, I was unable to test it myself due to login and limit issues; however, I recommend you try it.**
-     
+**Although DeepSeek was subjected to testing, I was unable to test it myself due to login and limit issues; however, I recommend you try it.**
 
 ## Features
 
@@ -59,6 +58,7 @@ Upload the SKILL.md file so that the outputs can be understood by artificial int
 ## Installation
 
 ```bash
-git clone [https://github.com/EnderBrine03/Text-Image-Protocol-TIP.git](https://github.com/EnderBrine03/Text-Image-Protocol-TIP.git)
+git clone https://github.com/EnderBrine03/Text-Image-Protocol-TIP.git
 cd Text-Image-Protocol-TIP
 pip install -r requirements.txt
+```
