@@ -3,6 +3,7 @@
 **TITC (The Image Text Coder)** is an experimental image-to-text encoding format designed to reduce text and tokenizer cost when representing images as plain text.
 
 Current version: **2.0**
+
 **Created by MageLordDev**
 
 Upload the `SKILL.md` file so that the outputs can be understood by artificial intelligence.
