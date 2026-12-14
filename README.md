@@ -16,7 +16,7 @@ Upload the `SKILL.md` file so that the outputs can be understood by artificial i
 
 - **ChatGPT**
   - Interpretation = Very close.
-  - Recreating it successfully at difficulty level 2.
+  - Recreating it successfully at difficulty level 2
 
 - **Claude**
   - Interpretation = Very close.
